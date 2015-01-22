@@ -4,7 +4,7 @@ The server (so far) has a rather simple structure.
 
 
 ### Overview
-The main class `RasperryLife.java` creates an instance of SystemManager. That class is responsible for starting and stopping any feature used by the server. `RBLSocketServer.java` and `RBLWebSocketServer.java` are responsible for accepting clients on the ports defined in `rbl_config.xml` (by default).
+
 
 ### Classes started by the SystemManager
 
