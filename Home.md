@@ -1,20 +1,5 @@
 Welcome to the server wiki!
 
-The server (so far) has a rather simple structure.
-
-
-### Overview
-
-
-### Classes started by the SystemManager
-
-[RBLSocketServer](RBLSocketServer)  
-[RBLWebSocketServer](RBLWebSocketServer)  
-[SerialConnector](SerialConnector)  
-[EventBusService](EventBusService)  
-[DataBaseHandler](DataBaseHandler)  
-[ScheduleManager](ScheduleManager)  
-
 ### Basic workflow
 When a client connects, the accepting server will delegate it to the ClientHandler (`ClientHandler.java` accessible as a singleton class) which will perform further preparations such as authenticating and registering the client in the system.
 
