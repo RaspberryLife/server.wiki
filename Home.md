@@ -39,5 +39,4 @@ Currently there is no real authentication mechanism. To have a minimal approach 
 To have a lightweight logging mechanism, the `Log` class proviedes a few methods to print a log to the console. It supports normal messages or messages with exceptions. in the future the log should be written to a file.
 
 ### Configuration
-The configuration for the server is done via a few config files in the `resource` directory.
-Note that for now the database configuration is provided by `hibernate.cfg.xml` for the hibernate library, but the configuration for the MySQL connection is stored in `rbl_config.xml`.
+See [Configuration](Configuration)
