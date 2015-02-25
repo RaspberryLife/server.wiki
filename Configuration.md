@@ -37,3 +37,37 @@ Editing the property
 <property name="hibernate.hbm2ddl.auto">create</property>
 ```
 will have no effect since it is overwritten by the server programmatically.
+
+## Email
+
+Sending email is currently under development.
+
+The testconfiguration is done via
+```
+<email>
+    <admin>peter.moesenthin@gmail.com</admin>
+    <sender>
+    <email>rbltestuser01@gmail.com</email>
+    <pw>DELETE PASSWORD BEFORE COMMIT</pw>
+    </sender>
+</email>
+```
+in `rbl_config.xml`.
+
+## Serial connection
+
+Edit the section
+```
+<serial>
+    <baudrate>9600</baudrate>
+    <data_bits>8</data_bits>
+    <stop_bits>1</stop_bits>
+    <parity>0</parity>
+    <message_byte_length>34</message_byte_length>
+    <override_port></override_port>
+</serial>
+```
+in `rbl_config.xml`. You can adjust connectivity to the used serial hardware by changing the paramteres
+*  `baudrate` for the connectivity speed.
+*  `override_port` if the serial connection should ne handled on another port.
+Other parameters should stay the same due to internal handling.
